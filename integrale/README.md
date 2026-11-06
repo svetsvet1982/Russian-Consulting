@@ -8,7 +8,7 @@
 | 2 « Le Pouvoir » | `saison2/arc4~6.md` | 0451–0900 | Notoriété(4) · Compromis(5) · Chute(6) |
 | 3 « L'Héritage » | `saison3/arc7~9.md` | 0901–1350 | Frontières(7) · Trahison(8) · Relève(9) |
 
-Word 전편: `integrale/Cabinet_Lutece_Integrale.docx` (시즌 1만: `saison1/Saison1_Cabinet_Lutece.docx`)
+Word 전편: `integrale/Cabinet_Lutece_Integrale.docx` · PDF 전편: `integrale/Cabinet_Lutece_Integrale.pdf` (시즌 1만 Word: `saison1/Saison1_Cabinet_Lutece.docx`)
 
 ## 규칙
 1 Aucun mensonge · 2 La cause avant l'argent · 3 Personne ne décide seul.

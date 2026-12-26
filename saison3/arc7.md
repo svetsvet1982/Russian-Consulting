@@ -15,7 +15,7 @@
 0906 ANTOINE : Maladroit ? Il a fallu vingt-six heures à Karim pour le démonter.  
 0907 DUMONT : Parce que vous aviez la clé. Nous, nous avons des enquêteurs et aucune clé.  
 0908 JULIEN : Qui dirige Atlas ?  
-0909 DUMONT : Nous l'ignorons. Un nom revient : Atlas Partners, société de droit luxembourgeois. Le président s'appellerait Gustave Rhein. Nous n'avons aucune photo de lui.  
+0909 DUMONT : Nous l'ignorons avec certitude. Un nom revient : Atlas Partners, société de droit luxembourgeois. Le président s'appellerait Gustave Rhein. Nous n'avons aucune photo de lui.  
 0910 HENRI : Aucune ?  
 0911 DUMONT : Un homme sans visage. Il ne signe jamais lui-même.  
 0912 KARIM : Que voulez-vous de nous ?  
@@ -33,8 +33,8 @@
 0924 ANTOINE : Brissac ? Le cheval de Troie ?  
 0925 DUMONT : Il dit qu'il a peur. Il dit qu'il a des documents. Et il demande à vous parler avant de parler à moi.  
 0926 HENRI : À nous ?  
-0927 DUMONT : Il dit que vous êtes les seuls à ne l'avoir jamais menti.  
-0928 JULIEN : Nous lui avons menti, pourtant. Au début, nous avons fait semblant d'y croire.  
+0927 DUMONT : Il dit que vous êtes les seuls à ne lui avoir jamais menti.  
+0928 JULIEN : Nous lui avons pourtant menti. Au début, nous avons fait semblant de croire en lui.  
 0929 DUMONT : Visiblement, ça lui a plu.  
 0930 KARIM : Henri, qu'est-ce qu'on fait ?  
 0931 HENRI : Nous votons. Règle cinq : l'offre est lue. Elle a été lue. Pour ?  
@@ -57,7 +57,7 @@
 0945 JULIEN : Pourquoi nous ?  
 0946 WEBER : Parce qu'on m'a dit que vous écriviez sans adjectifs.  
 0947 KARIM : C'est ma consigne.  
-0948 WEBER : Alors voici le fait : je suis le directeur de façade de quatorze sociétés. Ma signature légitime des virements dont je ne connais pas l'origine.  
+0948 WEBER : Alors voici le fait : je suis l'administrateur de façade de quatorze sociétés. Ma signature légitime des virements dont je ne connais pas l'origine.  
 0949 JULIEN : Combien de virements ?  
 0950 WEBER : Environ quatre cents, en six ans. Pour un total que je n'ose pas calculer.  
 0951 KARIM : Avez-vous des preuves ?  
@@ -72,18 +72,18 @@
 0960 JULIEN : Où ?  
 0961 KARIM : Au funiculaire. Dans dix minutes.  
 0962 WEBER : Je vous retrouve demain matin à neuf heures, devant la banque.  
-0963 JULIEN : Il est neuf heures cinq. Il n'est pas là.  
+0963 JULIEN : Le lendemain, neuf heures cinq. Il n'est pas là.  
 0964 KARIM : Il n'est jamais en retard.  
 0965 JULIEN : Appelle-le.  
 0966 KARIM : Messagerie.  
 0967 JULIEN : Je vais voir chez lui.  
-0968 LA FEMME : Monsieur ? Vous cherchez mon mari ?  
+0968 MME WEBER : Monsieur ? Vous cherchez mon mari ?  
 0969 JULIEN : Madame Weber ? Nous devions le voir ce matin.  
-0970 LA FEMME : Il est parti hier soir avec deux hommes. Ils ont dit qu'ils étaient du Parquet.  
+0970 MME WEBER : Il est parti hier soir avec deux hommes. Ils ont dit qu'ils étaient du Parquet.  
 0971 KARIM : Du Parquet ?  
-0972 LA FEMME : Ils avaient des cartes. Il les a suivis sans discuter.  
+0972 MME WEBER : Ils avaient des cartes. Il les a suivis sans discuter.  
 0973 JULIEN : Madame, le Parquet n'est jamais venu chez vous.  
-0974 LA FEMME : Alors qui m'a pris mon mari ?  
+0974 MME WEBER : Alors qui m'a pris mon mari ?  
 
 ## Chapitre 7-3 — Le Témoin  (tours 975–1012)
 
@@ -118,7 +118,7 @@
 1003 JULIEN : Moi. Je ne fais pas confiance aux repentis de dernière minute.  
 1004 ANTOINE : Moi, je pense que la justice se construit avec des gens comme lui.  
 1005 KARIM : Moi aussi.  
-1006 HENRI : Alors deux contre un, plus moi. Pour, à contrecœur. Comme d'habitude.  
+1006 HENRI : Alors trois pour, un contre. Et moi, pour, à contrecœur. Comme d'habitude.  
 1007 JULIEN : Je m'incline. Règle trois.  
 1008 THÉO : Messieurs, j'ai noté le lieu de l'hébergement sécurisé de monsieur Brissac. Souhaitez-vous que je le transmette au Parquet pour les contrôles ?  
 1009 HENRI : Non, Théo. Le Parquet connaît déjà l'adresse. Gardez-la pour vous.  
@@ -130,7 +130,7 @@
 
 1013 DUMONT : Monsieur Benali, je vais être franc. Le Parquet européen cherche un expert financier détaché. Un homme qui lit les flux mieux que mes équipes.  
 1014 KARIM : Et vous pensez à moi.  
-1015 DUMONT : J'ai pensé à vous dès le premier jour. Mission de trois ans, basée à Luxembourg. Statut de magistrat contractuel.  
+1015 DUMONT : J'ai pensé à vous dès le premier jour. Mission de trois ans, basée à Luxembourg. Statut d'agent contractuel du Parquet européen.  
 1016 KARIM : Un statut incompatible avec mon activité au cabinet.  
 1017 DUMONT : Complètement. Il faut choisir.  
 1018 KARIM : Je dois en parler à mes associés.  
@@ -157,8 +157,8 @@
 1039 HENRI : Avec plaisir, Théo.  
 1040 ANTOINE : Je prépare le dessert. Un vrai. Pas une baguette.  
 1041 JULIEN : Une baguette, ça n'a jamais fait de mal à personne.  
-1042 KARIM : Il y en a une dans la cuisine du cabinet depuis des mois. Elle est dure comme un tribunal.  
-1043 HENRI : Elle est un symbole.  
+1042 KARIM : Il y en a une dans la cuisine du cabinet depuis des mois. Elle est dure comme un code pénal.  
+1043 HENRI : C'est un symbole.  
 1044 KARIM : Elle est surtout périmée.  
 1045 JULIEN : Un toast, alors. À Karim, le plus lucide d'entre nous.  
 1046 KARIM : Un toast aux chiffres qui ne mentent pas.  

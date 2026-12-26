@@ -21,21 +21,21 @@
 0762 ANTOINE : Tu veux qu'on soupçonne l'homme de ménage ?  
 0763 JULIEN : Je veux surtout éviter de nous soupçonner entre nous.  
 0764 HENRI : Concentrons-nous sur les dégâts. Combien de clients ont écrit ?  
-0765 SAMIR : Seize, monsieur. Sur dix-sept dossiers en cours.  
-0766 HENRI : Quatorze demandent à reprendre leurs dossiers ?  
-0767 SAMIR : Seize. Les deux derniers veulent des garanties.  
-0768 KARIM : Il reste donc un dossier.  
-0769 SAMIR : Celui de monsieur Lemaire.  
+0765 SAMIR : Quatorze ont écrit pour reprendre leur dossier, monsieur. Sur dix-sept.  
+0766 HENRI : Et les trois autres ?  
+0767 SAMIR : Deux veulent des garanties. Et un seul ne demande rien.  
+0768 KARIM : Qui est-ce ?  
+0769 SAMIR : Monsieur Lemaire.  
 0770 HENRI : Bernard est resté ?  
 0771 SAMIR : Il dit qu'il ne lâche pas ses amis.  
 0772 JULIEN : Un boulanger de plus que nous ne méritons.  
-0773 HENRI : Un seul client sur dix-sept. Il faudra le défendre mieux que les seize autres.  
+0773 HENRI : Un seul client sur dix-sept qui ne demande rien. Il faudra le défendre mieux que les seize autres.  
 0774 ANTOINE : Le conseil de l'Ordre a avancé l'audience d'Henri à jeudi.  
 0775 HENRI : Je le sais.  
 0776 ANTOINE : Et le parquet rouvre la plainte contre moi. Le procureur a signé ce matin.  
 0777 HENRI : Je le sais aussi.  
 0778 KARIM : Le ministère a suspendu notre mission à la Caisse. Ferrand m'a appelé : il ne peut plus nous défendre.  
-0779 JULIEN : Le Quotidien m'a viré. Le directeur a dit : « Vos associés nous ont causé plus de tort que Vauclair. »  
+0779 JULIEN : Je n'ai même pas eu le temps de démissionner : le Quotidien m'a viré. Le directeur a dit : « Vos associés nous ont causé plus de tort que Vauclair. »  
 0780 HENRI : Quelle ironie. Daurelle nous attaque après nous avoir tendu la main.  
 0781 ANTOINE : Il protège sa banque. Aubry était son instrument.  
 0782 KARIM : Peut-être. Mais les faits sont exacts. C'est ça qui fait mal.  
@@ -50,9 +50,9 @@
 0788 KARIM : Dix heures, lundi. La banque vient de clôturer notre compte professionnel.  
 0789 ANTOINE : Sur quel motif ?  
 0790 KARIM : « Risque réputationnel ». Ils n'ont même pas osé écrire « fraude ».  
-0791 SAMIR : Monsieur, deux de nos juniors ont démissionné ce matin.  
+0791 SAMIR : Monsieur, deux de nos collaborateurs ont démissionné ce matin.  
 0792 HENRI : Lesquels ?  
-0793 SAMIR : Les deux stagiaires du pôle fiscal. Ils disent qu'ils craignent pour leur carrière.  
+0793 SAMIR : Le stagiaire et la secrétaire. Ils disent qu'ils craignent pour leur carrière.  
 0794 HENRI : Ils ont raison de craindre. Je ne leur en veux pas.  
 0795 THÉO : Et moi, monsieur Marchand, je reste.  
 0796 HENRI : Pourquoi, Théo ?  
@@ -74,7 +74,7 @@
 0812 JULIEN : Un aveu sans fard. Sans excuse.  
 0813 HENRI : Sans excuse, mais avec des réparations.  
 0814 ANTOINE : Quelles réparations ?  
-0815 HENRI : Karim republie le rapport complet. Julien publie sa clause. Antoine renonce à la mission ministérielle. Moi, je décline l'offre de Delcourt, officiellement.  
+0815 HENRI : Karim republie le rapport complet. Julien publie sa clause. Antoine écrit à Ferrand pour reconnaître son erreur. Moi, je décline l'offre de Delcourt, officiellement.  
 0816 KARIM : Et nous perdons tout.  
 0817 HENRI : Peut-être. Mais nous le perdons proprement.  
 0818 LEMAIRE : Messieurs, pardon. Je suis venu apporter des croissants.  

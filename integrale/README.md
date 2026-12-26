@@ -26,7 +26,7 @@ S2에서 추가: 4 잘못은 48시간 안에 고백 · 5 외부 제안은 넷 �
 | 2-1~2-4 | Premier Succès · Le Gros Client · Fuite · Rupture | 성공, Brissac, 유출, Antoine 이탈 |
 | 3-1~3-4 | Double Jeu · Les Chiffres Ne Mentent Pas · Audience · Cinquième Pouvoir | 잠입, 증거, 재판, 부분 승리 |
 | 4-1~4-4 | Les Projecteurs · L'Offre du Quotidien · La Commission · Dossier d'État | 명성, Julien 영입 제안, 국회 청문, Perrin 발견 |
-| 5-1~5-4 | La Faveur · Le Mensonge Utile · Le Prix de l'Ami · Les Quatre Règles Brisées | 규칙 4개가 하나씩 깨짐 |
+| 5-1~5-4 | La Faveur · Le Mensonge Utile · Le Prix de l'Ami · Les Quatre Fautes | 규칙 4개가 하나씩 깨짐 |
 | 6-1~6-4 | Le Scandale · La Descente · La Confession · Les Nouvelles Règles | 폭로, 몰락, 공개 고백, 7규칙 |
 | 7-1~7-4 | Bruxelles · Luxembourg · Le Témoin · Le Départ de Karim | 유럽검찰, Weber 실종, Brissac, Karim 이직 |
 | 8-1~8-4 | Les Nouveaux · Disparition · Le Soupçon · Pardon ou Justice | 신입, 증인 실종, 내부자 추적, Théo의 고백 |

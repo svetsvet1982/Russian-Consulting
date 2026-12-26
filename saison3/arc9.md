@@ -17,9 +17,9 @@
 1208 ANTOINE : Que voulez-vous ?  
 1209 RHEIN : Un échange. Brissac, Weber, et le silence sur les comptes de Zurich. En contrepartie, je restitue les fonds détournés des Fournils, et je fais cesser la plainte contre monsieur de Valmy.  
 1210 HENRI : Vous achetez notre silence.  
-1211 RHEIN : J'achète votre fatigue. Vous êtes deux hommes de cinquante ans qui se sont déjà fait renvoyer de leur vie une fois. Voulez-vous le refaire ?  
+1211 RHEIN : J'achète votre fatigue. Vous êtes deux hommes d'une cinquantaine d'années qui ont déjà tout quitté une fois. Voulez-vous le refaire ?  
 1212 ANTOINE : Vous connaissez beaucoup de choses sur nous.  
-1213 RHEIN : Je connais le prix de votre loyer, les honoraires de vos deux assistants, et le nom du boulanger qui vous nourrit.  
+1213 RHEIN : Je connais le prix de votre loyer, les salaires de vos jeunes collaborateurs, et le nom du boulanger qui vous nourrit.  
 1214 HENRI : Vous menacez Bernard Lemaire.  
 1215 RHEIN : Je constate qu'un boulanger est vulnérable.  
 1216 HENRI : Alors voici ma réponse, sans élever la voix. Non.  
@@ -37,7 +37,7 @@
 1228 HENRI : Voici ce que je ferai, monsieur Rhein. Je vous attendrai dans un tribunal. Vous viendrez, ou on viendra vous chercher.  
 1229 RHEIN : Je viendrai. Avec les meilleurs avocats d'Europe.  
 1230 HENRI : Je les connais presque tous.  
-1231 RHEIN : Je sais. L'un d'eux dîne souvent avec vous. Édouard Delcourt.  
+1231 RHEIN : Je sais. L'un d'eux fut votre associé. Édouard Delcourt.  
 1232 HENRI : Édouard ?  
 1233 RHEIN : Il est mon conseil depuis quinze ans. Il vous l'a sans doute dit.  
 1234 HENRI : Non.  
@@ -60,7 +60,7 @@
 1248 JULIEN : Appelle-moi Julien.  
 1249 NOÉ : Julien.  
 1250 ANTOINE : Basile, les prévisions ?  
-1251 BASILE : Si l'opération réussit, trois scénarios. Le meilleur : Rhein est arrêté, les fonds sont gelés, Atlas s'effondre. Le moyen : Rhein s'échappe, mais son réseau tombe. Le pire : tout est détruit avant la perquisition, avec quinze pour cent de probabilité.  
+1251 BASILE : Je vois trois scénarios. Le meilleur : Rhein est arrêté, les fonds sont gelés, Atlas s'effondre. Le médian : Rhein s'échappe, mais son réseau tombe. Le pire : tout est détruit avant la perquisition, avec quinze pour cent de probabilité.  
 1252 HENRI : Et Brissac ?  
 1253 DUMONT : Les enquêteurs maltais ont localisé la clinique. Il est vivant. L'extraction est prévue à cinq heures quarante-cinq. Quinze minutes avant le reste.  
 1254 THÉO : Je peux aider, monsieur le procureur.  
@@ -104,7 +104,7 @@
 1289 DELCOURT : C'est un tableau.  
 1290 KARIM : C'est un tableau avec votre signature, maître. Pour les consultations juridiques validant chaque structure.  
 1291 DELCOURT : J'ai rédigé des avis. Des avis de droit.  
-1292 KARIM : Soixante-trois avis. À six cent mille euros l'unité. Je vous ai compté trente-sept millions d'honoraires.  
+1292 KARIM : Soixante-trois avis. À six cent mille euros l'unité. Je vous ai compté près de trente-huit millions d'honoraires.  
 1293 DELCOURT : Mes honoraires sont confidentiels.  
 1294 KARIM : Plus maintenant.  
 1295 DELCOURT : Monsieur le procureur, je demande une suspension.  
@@ -118,7 +118,7 @@
 1303 DELCOURT : Que veux-tu que je fasse ?  
 1304 HENRI : Ce que je n'ai pas fait. Témoigne.  
 1305 DELCOURT : Contre mon client ?  
-1306 HENRI : Contre ton ancien client. Dans une salle d'audience, un avocat peut changer de camp. Une fois dans sa vie.  
+1306 HENRI : Contre ton client, oui. Le secret professionnel protège les confidences, pas les crimes. Il te reste à choisir ton camp.  
 1307 DELCOURT : Et ma réputation ?  
 1308 HENRI : Elle est déjà jugée. Il te reste à décider dans quel sens.  
 1309 DELCOURT : Monsieur le procureur, je me retire de la défense de monsieur Rhein.  
@@ -130,7 +130,7 @@
 ## Chapitre 9-4 — La Relève  (tours 1314–1350)
 
 1314 LE PRÉSIDENT : Le tribunal condamne Étienne Vauclair à sept ans d'emprisonnement et à une amende de quinze millions d'euros. Gérard Morel à quatre ans. Alexandre Brissac, témoin repenti, à un an avec sursis.  
-1315 LE PRÉSIDENT : Gustave Rhein est mis en examen devant la juridiction européenne. Son procès aura lieu au printemps.  
+1315 LE PRÉSIDENT : Gustave Rhein est renvoyé devant le tribunal correctionnel de Bruxelles. Son procès aura lieu au printemps.  
 1316 HENRI : Voilà. C'est fini.  
 1317 ANTOINE : Pas tout à fait. Rhein n'est pas encore jugé.  
 1318 HENRI : Mais Atlas est tombé. Trente et une sociétés dissoutes. Neuf cents millions saisis.  
@@ -154,15 +154,15 @@
 1336 HENRI : Appelle-moi Henri.  
 1337 THÉO : Henri.  
 1338 KARIM : Il aura fallu quatre ans.  
-1339 HENRI : Quatre ans, un procès, un exil à Dubaï, un Parquet européen et un blâme. Ça valait le coup.  
+1339 HENRI : Quatre ans, un procès, un exil à Dubaï, un Parquet européen et une suspension. Ça valait le coup.  
 1340 HENRI : Messieurs, un dernier café. Chez nous.  
 1341 KARIM : Au café Lutèce ?  
 1342 HENRI : Où d'autre ?  
-1343 THÉO : Vous avez tous dit non, ce matin. Maintenant, il faut savoir à qui nous allons dire oui.  
+1343 THÉO : « Vous avez tous dit non, ce matin. Maintenant, il faut savoir à qui nous allons dire oui. » C'est la première phrase que j'ai entendue de lui.  
 1344 BASILE : Il a un petit côté poète, votre monsieur Marchand.  
 1345 NOÉ : Il a surtout un petit côté avocat.  
 1346 LE SERVEUR : Messieurs, la terrasse est pleine ce matin. Il me reste une grande table. Ça ne vous dérange pas de la partager ?  
 1347 HENRI : Aucun problème.  
 1348 LE SERVEUR : Alors je mets huit cafés sur la même addition ? Ça fait toujours plaisir, des clients qui s'entendent.  
-1349 JULIEN : Ils s'entendent déjà.  
-1350 HENRI : Non, Julien. Ils se découvrent.  
+1349 JULIEN : On s'entend plutôt bien, maintenant.  
+1350 HENRI : Non, Julien. Nous nous découvrons encore.  

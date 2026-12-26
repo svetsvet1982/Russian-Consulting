@@ -18,7 +18,7 @@
 0459 ANTOINE : Si, Karim. On a le droit. C'est même ce qui nous distingue des gros cabinets.  
 0460 HENRI : Messieurs, un mot avant la réunion. Le conseil de l'Ordre a reporté mon audience au mois prochain. Antoine, le parquet a classé ton dossier sous réserve.  
 0461 ANTOINE : Sous réserve de quoi ?  
-0462 HENRI : Sous réserve que Vauclair soit condamné. S'il ne l'est pas, la plainte contre vous rouvre.  
+0462 HENRI : Sous réserve que Vauclair soit condamné. S'il ne l'est pas, la plainte contre toi rouvre.  
 0463 ANTOINE : Autrement dit, je suis l'otage de la justice française.  
 0464 JULIEN : Tu es un otage qui a un très bon avocat.  
 0465 HENRI : Merci, Julien. Passons à l'ordre du jour : un député nous a écrit.  
@@ -43,8 +43,8 @@
 0484 JULIEN : Je vais écouter. Écouter n'engage à rien.  
 0485 HENRI : Julien. Règle un.  
 0486 JULIEN : Je sais, Henri. Pas de mensonge, même par omission. Je vous raconterai le dîner.  
-0487 THÉO : Messieurs, pardon. Un monsieur attend en bas. Il dit s'appeler Paul Ferrand, directeur de cabinet du ministre de l'Économie.  
-0488 HENRI : Faites-le monter, Théo. Et du bon café, cette fois.  
+0487 THÉO : Messieurs, pardon. Le directeur de cabinet du ministre de l'Économie, monsieur Paul Ferrand, demande un rendez-vous urgent. Il propose jeudi.  
+0488 HENRI : Acceptez, Théo. Et prévoyez du bon café, cette fois.  
 
 ## Chapitre 4-2 — L'Offre du Quotidien  (tours 489–526)
 
@@ -104,7 +104,7 @@
 0539 DELCOURT : Mon ancien associé, maître Marchand, est un homme brillant. Mais je dois relever un risque : ces mesures étoufferont le marché du crédit. Les entreprises de taille moyenne ne trouveront plus personne pour les financer.  
 0540 HENRI : Édouard, tu as raison sur un point : le crédit est essentiel. Mais pas le crédit prédateur.  
 0541 DELCOURT : Les prédateurs de l'un sont les sauveurs de l'autre.  
-0542 ANTOINE : Permettez, maître Delcourt. J'ai conseillé des fermetures d'usines. Je sais ce que fait un sauveur qui ne rend pas de comptes. Nos chiffres montrent neuf mille emplois détruits. Où sont vos sauveurs ?  
+0542 ANTOINE : Permettez, maître Delcourt. J'ai conseillé des fermetures d'usines. Je sais ce que fait un sauveur qui ne rend pas de comptes. Nos chiffres montrent neuf mille emplois menacés. Où sont vos sauveurs ?  
 0543 DELCOURT : Monsieur de Valmy, on ne juge pas une industrie sur un scandale.  
 0544 ANTOINE : On la juge sur onze scandales. J'ai les noms.  
 0545 DELCOURT : Les noms ne sont pas des jugements, monsieur de Valmy. Ce sont des accusations.  
@@ -125,11 +125,11 @@
 0560 HENRI : Tu me proposes ça maintenant ?  
 0561 DELCOURT : Je te le propose parce que ton nom pèse. Et parce que, dans trois ans, tu n'auras plus d'argent pour tenir ta cause.  
 0562 HENRI : Je réfléchirai.  
-0563 DELCOURT : Vous avez toujours réfléchi trop longtemps, maître.  
+0563 DELCOURT : Tu as toujours réfléchi trop longtemps, Henri.  
 
 ## Chapitre 4-4 — Dossier d'État  (tours 564–600)
 
-0564 FERRAND : Messieurs, ce que je vais vous dire est confidentiel. Le ministre souhaite qu'il le reste.  
+0564 FERRAND : Messieurs, merci de me recevoir. Ce que je vais vous dire est confidentiel. Le ministre souhaite qu'il le reste.  
 0565 HENRI : Nous sommes tenus au secret professionnel, monsieur le directeur.  
 0566 FERRAND : La Caisse de prévoyance des fonctionnaires a placé quatre cents millions d'euros dans des fonds liés à Orion Capital. Ces fonds se sont effondrés. Il manque cent quatre-vingts millions.  
 0567 KARIM : Cent quatre-vingts millions d'argent public.  
@@ -150,7 +150,7 @@
 0582 HENRI : Antoine, tu les surmènes.  
 0583 ANTOINE : Je les forme.  
 0584 JULIEN : Et moi ?  
-0585 KARIM : Toi, tu as ton dîner. Réponds-nous demain.  
+0585 KARIM : Toi, tu dois nous donner ta réponse à Daurelle. Demain matin, au plus tard.  
 0586 JULIEN : Je répondrai.  
 0587 SAMIR : Monsieur Benali, j'ai trouvé les procès-verbaux du comité d'investissement de la Caisse. Il y en a vingt-trois depuis 2019.  
 0588 KARIM : Lisons-les. Ligne par ligne.  

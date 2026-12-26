@@ -62,7 +62,7 @@
 0200 ANTOINE : Deux millions, Henri. On paie les loyers, les salaires, l'URSSAF. On peut recruter. On peut respirer.  
 0201 HENRI : Et la règle deux ? La cause avant l'argent ?  
 0202 ANTOINE : Un client qui veut mener sa propre enquête, c'est une cause, non ?  
-0203 KARIM : Je suis d'accord avec Antoine, mais pas sur le montant. Sur le principe : si l'audit est réel, le dossier est propre. S'il est truqué, je le saurai.  
+0203 KARIM : Je suis d'accord avec Antoine, mais pour une autre raison : si l'audit est réel, le dossier est propre. S'il est truqué, je le saurai.  
 0204 JULIEN : Moi, je suis contre. Un patron éolien avec deux millions de budget juridique, qui débarque trois mois après notre victoire contre Vauclair ? Ça sent la porte d'entrée.  
 0205 ANTOINE : Tu vois des complots partout.  
 0206 JULIEN : Je vois des coïncidences. C'est mon métier, je te l'ai déjà dit.  
@@ -84,7 +84,7 @@
 0222 BRISSAC : C'est précisément ce qui m'a plu.  
 0223 KARIM : Signez ici. Et ici. Et paraphez la page quatre.  
 0224 BRISSAC : Voilà. Vous venez de gagner, ou de perdre, la partie la plus intéressante de votre carrière.  
-0225 JULIEN : Monsieur Brissac, dans mon ancien métier, les gens qui disent ce genre de phrase finissent généralement en une.  
+0225 JULIEN : Monsieur Brissac, dans mon ancien métier, les gens qui disent ce genre de phrase finissent généralement à la une.  
 
 ## Chapitre 2-3 — Fuite  (tours 226–262)
 
@@ -92,7 +92,7 @@
 0227 HENRI : Expliquez-vous, Karim.  
 0228 KARIM : Ce matin, maître Sauvage a cité à l'audience une note interne. Ma note. Celle qui n'existait que sur notre serveur. Mot pour mot.  
 0229 JULIEN : Une fuite. Vous êtes sûr ?  
-0230 KARIM : Je ne suis sûr que d'une chose : cette note n'a existé que sur quatre ordinateurs.  
+0230 KARIM : Je ne suis sûr que d'une chose : cette note n'existait que sur quatre ordinateurs.  
 0231 ANTOINE : Quatre ordinateurs, quatre suspects. Bravo, on a un huis clos.  
 0232 HENRI : Alors faisons les choses correctement. Chacun répond à une question. Une seule. Honnêtement.  
 0233 JULIEN : Je commence. Posez-la.  

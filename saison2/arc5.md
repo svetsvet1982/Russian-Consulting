@@ -7,7 +7,7 @@
 
 ## Chapitre 5-1 — La Faveur  (tours 601–638)
 
-0601 PERRIN : Maître Marchand, merci de me recevoir chez vous. J'ai appris que votre mission à la Caisse avançait vite.  
+0601 PERRIN : Maître Marchand, merci de me recevoir. J'ai appris que votre mission à la Caisse avançait vite.  
 0602 HENRI : Elle avance, monsieur le député. Qui vous l'a dit ?  
 0603 PERRIN : Les couloirs du ministère sont plus bavards que vous ne le pensez.  
 0604 HENRI : Que voulez-vous ?  
@@ -29,8 +29,8 @@
 0620 ANTOINE : Mais le texte de loi ? Si Perrin tombe, on perd le vote.  
 0621 KARIM : Et la fondation perd son argent.  
 0622 HENRI : La fondation n'est pas à vendre.  
-0623 ANTOINE : Henri, c'est trois cents victimes des fonds que nous aidons.  
-0624 HENRI : Antoine, je sais ce que nous aidons. Mais nous n'achetons pas des victimes avec des omissions.  
+0623 ANTOINE : Henri, ce sont trois cents victimes que nous aidons.  
+0624 HENRI : Antoine, je sais ce que nous aidons. Mais on n'aide pas des victimes au prix d'une omission.  
 0625 KARIM : Votons.  
 0626 HENRI : Il n'y a rien à voter. La règle est écrite.  
 0627 KARIM : Bon. Alors je rédige la version finale du rapport cette nuit.  
@@ -127,7 +127,7 @@
 0712 HENRI : J'ai écouté.  
 0713 JULIEN : Il a écouté, comme moi. Voilà qui est instructif.  
 
-## Chapitre 5-4 — Les Quatre Règles Brisées  (tours 714–750)
+## Chapitre 5-4 — Les Quatre Fautes  (tours 714–750)
 
 0714 KARIM : Il est vingt-trois heures. Nous sommes tous là. Je propose qu'on dise tout, une fois pour toutes.  
 0715 HENRI : Je commence. J'ai reçu une offre de Delcourt Lassalle il y a quatre jours. J'ai négocié sans vous en parler. J'ai failli accepter.  
@@ -140,7 +140,7 @@
 0722 KARIM : Et moi, j'ai déplacé le nom de Perrin dans l'annexe C du rapport. Henri m'avait pourtant dit non.  
 0723 HENRI : Karim.  
 0724 KARIM : Je pensais que le texte de loi valait plus qu'une page. Je me suis trompé, je le sais maintenant.  
-0725 HENRI : Quatre règles brisées en un mois.  
+0725 HENRI : Quatre fautes en un mois.  
 0726 JULIEN : Une chacun. Quel équilibre.  
 0727 ANTOINE : Ce n'est pas drôle.  
 0728 JULIEN : Non, ce n'est pas drôle.  
@@ -161,8 +161,8 @@
 0743 ANTOINE : Quelqu'un frappe à la porte.  
 0744 THÉO : Messieurs, pardon. J'ai trouvé quelque chose d'inquiétant. Le journal de Vincent Aubry est en ligne depuis dix minutes.  
 0745 JULIEN : Déjà ?  
-0746 THÉO : Et il parle de vous quatre. « Lutèce : les quatre règles brisées. »  
-0747 KARIM : Quatre règles brisées ? Il connaît les règles ?  
-0748 THÉO : Il les cite toutes les trois. Avec les dates de vos manquements.  
+0746 THÉO : Et il parle de vous quatre. « Lutèce : quatre associés, quatre manquements. »  
+0747 KARIM : Quatre manquements ? Il connaît nos règles ?  
+0748 THÉO : Il cite les trois règles, avec les dates de vos fautes.  
 0749 HENRI : Quelqu'un a parlé.  
 0750 KARIM : Quelqu'un de chez nous.  

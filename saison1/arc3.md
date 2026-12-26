@@ -21,15 +21,15 @@
 0312 MOREL : Monsieur, c'est imprudent.  
 0313 VAUCLAIR : Morel, un homme qui hésite me coûte plus cher qu'un homme qui lit. Donnez-la-lui.  
 0314 ANTOINE : Merci, monsieur Vauclair. Je commence ce soir.  
-0315 LE SERVEUR : Messieurs, c'est la fermeture. Ah, tiens, quelqu'un a oublié un manteau ici.  
-0316 ANTOINE : C'est le mien. Merci. Henri, Karim, Julien : ne partez pas tout de suite.  
+0315 JULIEN : Il est deux heures du matin, et quelqu'un ouvre la porte du cabinet.  
+0316 ANTOINE : C'est moi. Je viens chercher mon manteau. Henri, Karim, Julien : ne partez pas tout de suite.  
 0317 KARIM : Tu n'as pas honte de revenir ?  
 0318 ANTOINE : Pas une seconde. Regardez ça.  
 0319 JULIEN : Une clé USB ?  
 0320 ANTOINE : La comptabilité parallèle d'Orion Capital. Les virements, les sociétés écrans, les pots-de-vin à la banque de madame Carpentier. Tout. Remis de la main de Vauclair.  
 0321 HENRI : Vous l'avez volée ?  
 0322 ANTOINE : Obtenue, nuance. Il me l'a donnée pour que je la lise. Et j'ai enregistré toute la conversation, en présence de son directeur juridique.  
-0323 HENRI : Un enregistrement clandestin n'est pas recevable sans précaution...  
+0323 HENRI : Un enregistrement clandestin n'est pas toujours recevable en justice...  
 0324 ANTOINE : Je sais. Ça relève de l'article 226-1 du Code pénal. Je prends le risque. Ce que j'ai fait, je l'ai fait seul, donc j'en répondrai seul.  
 0325 KARIM : Tu aurais pu nous le dire.  
 0326 ANTOINE : Si je vous l'avais dit, Julien n'aurait pas joué la colère aussi bien.  
@@ -62,7 +62,7 @@
 0350 HENRI : Ça, c'est une affaire pour le parquet national financier. Nous devons le saisir ce soir.  
 0351 ANTOINE : Et l'article ?  
 0352 JULIEN : Il est prêt. Il part demain matin à sept heures. Le Fil et deux quotidiens nationaux, en simultané.  
-0353 LE RÉDACTEUR : Julien, c'est Olivier. J'ai un problème. Vauclair vient d'obtenir une ordonnance sur requête. Interdiction de publier toute information tirée de ces documents.  
+0353 LE RÉDACTEUR : Julien, c'est Olivier. J'ai un problème. Vauclair vient de me notifier une ordonnance sur requête. Interdiction de publier toute information tirée de ces documents.  
 0354 JULIEN : Une ordonnance sur requête ? Sans débat contradictoire ?  
 0355 LE RÉDACTEUR : Signée hier soir. Le juge dit que les documents sont volés.  
 0356 HENRI : Obtenus, pas volés. Donnez-moi l'ordonnance. Je demanderai sa rétractation dès demain matin.  

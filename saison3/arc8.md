@@ -17,7 +17,7 @@
 1058 NOÉ : Et les vivants ?  
 1059 JULIEN : Les vivants mentent tous, à des degrés variables. C'est tout le métier.  
 1060 SAMIR : Messieurs, le tableau des dossiers est à jour. Vingt-deux affaires.  
-1061 HENRI : Vingt-deux. Pour six personnes. C'est un record de déraison.  
+1061 HENRI : Vingt-deux. Pour sept personnes. C'est un record de déraison.  
 1062 ANTOINE : C'est un record de besoin.  
 1063 JULIEN : Un record de baguettes reçues.  
 1064 HENRI : Messieurs, un point de méthode. Nous avons un protocole de coopération avec le Parquet européen. Le lieu de séjour de monsieur Brissac est secret. Il ne sera communiqué à personne hors de nous.  
@@ -48,7 +48,7 @@
 
 1087 DUMONT : Maître Marchand, ce que je vais vous dire ne sortira pas de cette pièce. Brissac a disparu.  
 1088 HENRI : Disparu ?  
-1089 DUMONT : Cette nuit. Entre trois et quatre heures. Les deux gardiens ont été retrouvés ligotés. Brissac n'était plus dans sa chambre.  
+1089 DUMONT : Cette nuit. Entre trois et quatre heures. Les deux gardiens de nuit ont été retrouvés ligotés. Brissac n'était plus dans sa chambre.  
 1090 ANTOINE : Comment est-ce possible ?  
 1091 DUMONT : Quelqu'un connaissait l'adresse, les horaires de relève, et le code de la porte.  
 1092 HENRI : Le code de la porte.  
@@ -65,9 +65,9 @@
 1103 DUMONT : Non. Je ne le crois pas. Mais la preuve que vous ne l'avez pas fait m'est nécessaire.  
 1104 HENRI : Vous l'aurez.  
 1105 DUMONT : Dans quarante-huit heures.  
-1106 HENRI : Antoine, rentre. Réunis les autres. Tout le monde à la salle de réunion, ce soir.  
-1107 ANTOINE : J'arrive. Mon Dieu. Qu'on ait trouvé son hôtel...  
-1108 HENRI : Ce n'est pas son hôtel. C'était une maison de sécurité. Et nous sommes six à savoir où elle était.  
+1106 HENRI : Antoine, appelle Samir et Théo. Tout le monde à la salle de réunion, ce soir.  
+1107 ANTOINE : Je m'en occupe. Mon Dieu. Comment ont-ils pu trouver cette adresse...  
+1108 HENRI : Ce n'est pas son hôtel. C'était une maison de sécurité. Et nous ne sommes que cinq à savoir où elle était.  
 1109 HENRI : Alors le traître est parmi nous.  
 1110 KARIM : Le traître est peut-être Dumont lui-même.  
 1111 HENRI : Karim, tu es à Luxembourg.  
@@ -78,7 +78,7 @@
 1116 KARIM : Ceux qui sont là depuis moins d'un an. Et qui ont tout à perdre.  
 1117 HENRI : Théo, Basile, Noé.  
 1118 KARIM : Basile et Noé sont arrivés il y a quinze jours. Ils n'avaient pas l'adresse.  
-1119 KARIM : Je ne veux rien dire, Henri. Je veux vérifier. Les journaux de connexion, les téléphones, les accès.  
+1119 KARIM : Je ne veux accuser personne, Henri. Je veux vérifier. Les journaux de connexion, les téléphones, les accès.  
 1120 HENRI : Fais-le. Mais discrètement.  
 1121 KARIM : Je préfère le faire avec tous.  
 1122 HENRI : Alors réunion, ce soir. Salle fermée, téléphones sur la table.  
@@ -100,7 +100,7 @@
 1135 HENRI : Garnier, comme Théo Garnier.  
 1136 KARIM : Le père de Théo.  
 1137 HENRI : Son père travaillait pour Vauclair ?  
-1138 KARIM : Son père était le comptable d'Orion. Il a perdu son emploi il y a deux ans. Il doit quatre cent mille euros à un prêteur.  
+1138 KARIM : Son père était chef comptable chez Orion. Il a perdu son emploi il y a deux ans. Il doit quatre cent mille euros à un prêteur.  
 1139 ANTOINE : Qui est le prêteur ?  
 1140 KARIM : Une société luxembourgeoise. Je te laisse deviner le nom.  
 1141 ANTOINE : Sofimar.  
@@ -118,10 +118,10 @@
 1153 THÉO : Je préfère rester debout.  
 1154 ANTOINE : Assieds-toi. Je te le demande en ami.  
 1155 THÉO : D'accord.  
-1156 ANTOINE : Où étais-tu le soir du vingt-trois ?  
-1157 THÉO : Au cabinet. Avec monsieur Benali.  
-1158 KARIM : Pas jusqu'au bout. Tu es parti à vingt-deux heures.  
-1159 THÉO : Oui.  
+1156 ANTOINE : Où étais-tu la nuit où Brissac a disparu ?  
+1157 THÉO : À mon hôtel, à Bruxelles. Je dormais.  
+1158 KARIM : Ton téléphone professionnel dormait à l'hôtel. Pas l'autre.  
+1159 THÉO : L'autre ?  
 1160 ANTOINE : Qui est Mathieu ?  
 1161 THÉO : ...  
 1162 HENRI : Théo.  
@@ -136,7 +136,7 @@
 1168 KARIM : Quels renseignements ?  
 1169 THÉO : D'abord, des informations sur nos dossiers. Il me demandait, un soir au téléphone, comment ça avançait. Je disais que ça allait. C'était tout.  
 1170 HENRI : Et ensuite ?  
-1171 THÉO : Un homme est venu à la maison. Il a dit que si je ne donnais pas des détails, mon père serait poursuivi pour détournement. Il avait signé des pièces qu'il ne comprenait pas.  
+1171 THÉO : Un homme est venu à la maison. Il a dit que si je ne donnais pas de détails, mon père serait poursuivi pour détournement. Il avait signé des pièces qu'il ne comprenait pas.  
 1172 JULIEN : C'est toi qui as parlé à Aubry.  
 1173 THÉO : Oui. La nuit où monsieur Benali a déplacé le nom dans l'annexe. J'ai vu la page. J'ai dit à mon père ce que j'avais vu. Il l'a transmis.  
 1174 ANTOINE : Et l'adresse de Brissac ?  

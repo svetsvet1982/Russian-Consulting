@@ -27,7 +27,7 @@
 0018 HENRI : Henri Marchand. Avocat, sans cabinet depuis ce matin.  
 0019 KARIM : Karim Benali, expert-comptable. Commissaire aux comptes, pour être précis. Mon ancien employeur dirait « en suspension volontaire ».  
 0020 ANTOINE : Antoine de Valmy. Stratégie. Enfin, j'étais stratège jusqu'à neuf heures quarante.  
-0021 JULIEN : Journaliste, jusqu'à neuf heures trente-cinq. Vous m'avez battu de cinq minutes.  
+0021 JULIEN : Journaliste, jusqu'à neuf heures trente-cinq. Je vous ai battu de cinq minutes.  
 0022 LE SERVEUR : Alors je mets quatre cafés sur la même addition ? Ça fait toujours plaisir, des clients qui s'entendent.  
 0023 HENRI : Nous ne nous entendons pas. Nous nous découvrons.  
 0024 ANTOINE : Je lance le tour de table. Pourquoi êtes-vous partis ? Moi, c'est une usine fermée en Moselle.  
@@ -47,7 +47,7 @@
 
 ## Chapitre 1-2 — Le Dossier  (tours 38–75)
 
-0038 HENRI : Neuf heures dix. Votre homme est en retard, monsieur Roux.  
+0038 HENRI : Neuf heures dix, le lendemain. Cela fait à peine un jour que nous nous connaissons, et votre homme est déjà en retard, monsieur Roux.  
 0039 JULIEN : Ce n'est pas « mon homme ». C'est Bernard Lemaire, trois cents boulangeries, quatre mille salariés. Je l'ai interviewé il y a deux ans. Il m'a appelé hier soir, paniqué.  
 0040 KARIM : Pourquoi vous, plutôt qu'un avocat ?  
 0041 JULIEN : Parce qu'il n'a pas de quoi payer un avocat. Justement.  
@@ -77,7 +77,7 @@
 0065 ANTOINE : Quoi donc ?  
 0066 KARIM : Page quarante du bilan 2022. Un virement de quatre cent quatre-vingt mille euros vers une société nommée Sofimar Luxembourg. Aucune facture en face.  
 0067 LEMAIRE : Sofimar ? Je n'ai jamais entendu ce nom.  
-0068 KARIM : Elle a pourtant reçu de l'argent de vos comptes. Ordre signé par votre ancien directeur financier.  
+0068 KARIM : Elle a pourtant reçu de l'argent de vos comptes. Ordre de virement signé par votre ancien directeur financier.  
 0069 LEMAIRE : Delaunay ? Il est parti il y a un an, sans un mot.  
 0070 JULIEN : Ma phrase préférée : « Il est parti sans un mot. » En général, ça veut dire qu'il parle déjà à quelqu'un d'autre.  
 0071 HENRI : Monsieur Lemaire, vous avez peut-être été volé. Et de l'intérieur.  
@@ -147,7 +147,7 @@
 0129 KARIM : Un journaliste avec des adjectifs, c'est un procès.  
 0130 HENRI : Monsieur le président, le fonds Orion Capital réclame une créance qui n'est pas opposable à monsieur Lemaire. La notification n'a jamais été faite dans les formes.  
 0131 LE PRÉSIDENT : Maître Marchand, vous plaidez seul ?  
-0132 HENRI : Je plaide pour un homme qui n'a plus de défenseur, monsieur le président. Moi non plus, d'ailleurs.  
+0132 HENRI : Je plaide pour un homme qui ne peut plus payer d'avocat, monsieur le président. Et je n'ai moi-même plus de cabinet.  
 0133 LE PRÉSIDENT : Maître Sauvage, pour Orion : qu'avez-vous à répondre ?  
 0134 SAUVAGE : Rien de solide, monsieur le président. Nous sollicitons un délai.  
 0135 LE PRÉSIDENT : Le délai est accordé, à une condition : la saisie est suspendue jusqu'à l'audience au fond.  
